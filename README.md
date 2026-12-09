@@ -1,8 +1,4 @@
 
-
-***
-
-```markdown
 # Лабораторная работа L04: Основы Ansible
 
 ## Цель работы
@@ -49,5 +45,4 @@ sudo chmod 0440 /etc/sudoers.d/ansible-nopasswd
 <img width="974" height="143" alt="image" src="https://github.com/user-attachments/assets/e11bb74a-4165-4d22-9b74-ee1989ba050e" />
 
 
-Сайт доступен по адресу `http://localhost`. На странице отображается текст "It works! Ubuntu + Ansible + Nginx".
-```
+Сайт доступен по адресу `http://localhost`. 
