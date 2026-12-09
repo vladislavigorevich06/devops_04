@@ -1,0 +1,19 @@
+---
+- name: Install nginx
+  ansible.builtin.apt:
+    name: nginx
+    state: present
+    update_cache: true
+
+- name: Copy index.html
+  ansible.builtin.copy:
+    src: "{{ playbook_dir }}/index.html"
+    dest: /var/www/html/index.html
+    mode: '0644'
+  notify: Restart nginx
+
+- name: Ensure nginx is running
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: true
